@@ -14,7 +14,7 @@
   <parent>
     <groupId>com.lintyservices</groupId>
     <artifactId>sonar-plugin-parent-pom</artifactId>
-    <version>1.1.0</version>
+    <version>1.15.0</version>
   </parent>
 
   <groupId>com.lintyservices.sonar.plugins.modelsim</groupId>
