@@ -11,6 +11,7 @@ on:
         required: true
       next_version:
         description: 'Next development cycle version (i.e.: 1.3.0-SNAPSHOT)'
+        default: '-SNAPSHOT'
         required: true
 
 jobs:
