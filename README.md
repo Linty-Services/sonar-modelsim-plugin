@@ -69,6 +69,8 @@ at [https://demo.linty-services.com/dashboard?id=modelsim-coverage](https://demo
 
 | ModelSim/QuestaSim Plugin | SonarQube Community |
 | ------------------------- | ------------------- |
+| 1.16.0                    | 26.1.0.118079       |
+| 1.15.0                    | 26.1.0.118079       |
 | 1.14.0                    | 26.1.0.118079       |
 | 1.13.0                    | 25.3.0.104237       |
 
